@@ -1,6 +1,6 @@
 # Custom sprites
 
-The Fallout 2 sprites made for FOC and for Lost Vegas: built from 3D models (FOnline 3D's moves on the Hog rigging, New Vegas and Fallout: Brotherhood of Steel bodies) or from photographs, never ported whole from another game. Each folder holds a sprite's FRMs (one per animation, six facings each) and a preview.
+The Fallout 2 sprites made for FOC and for Lost Vegas: built from 3D models (FOnline 3D's moves on the Hog rigging, New Vegas and Fallout: Brotherhood of Steel bodies) or from photographs, never ported whole from another game. From Lost Vegas, its people and its super mutants. Each folder holds a sprite's FRMs (one per animation, six facings each) and a preview.
 
 Credits and permissions for the parts they are made from are in each project's `mod/assets.csv`; several are still to be settled before anything is released.
 
@@ -49,6 +49,91 @@ Credits and permissions for the parts they are made from are in each project's `
 | `nvjess` | Lost Vegas | Jessup | 126 | ![](critters/humans/nvjess/preview.gif) |
 | `nvmcmu` | Lost Vegas | McMurphy | 126 | ![](critters/humans/nvmcmu/preview.gif) |
 | `nvknel` | Lost Vegas | the kneeling Courier | 2 | ![](critters/humans/nvknel/preview.gif) |
+| `nr001m` | Lost Vegas | NCR, a man: NCR Trooper armour, NCR Trooper helmet (102 people) | 126 | ![](critters/humans/nr001m/preview.gif) |
+| `nr002f` | Lost Vegas | NCR, a woman: NCR Trooper armour, NCR Trooper helmet (70 people) | 126 | ![](critters/humans/nr002f/preview.gif) |
+| `nr003m` | Lost Vegas | NCR, a man: Gambler 01 outfit, Reading glasses (63 people) | 126 | ![](critters/humans/nr003m/preview.gif) |
+| `nr004f` | Lost Vegas | NCR, a woman: Gambler 01 outfit, Reading glasses (55 people) | 126 | ![](critters/humans/nr004f/preview.gif) |
+| `nr005m` | Lost Vegas | NCR, a man: Dam War Trooper, NCR Trooper Goggles helmet (47 people) | 126 | ![](critters/humans/nr005m/preview.gif) |
+| `nr006m` | Lost Vegas | NCR, a man: Dam War Ranger, NCR Ranger hat (39 people) | 126 | ![](critters/humans/nr006m/preview.gif) |
+| `nr007m` | Lost Vegas | NCR, a man: NCR Ranger Patrol armour, NCR Ranger hat (32 people) | 126 | ![](critters/humans/nr007m/preview.gif) |
+| `nr008m` | Lost Vegas | NCR, a man: NCR Ranger Combat armour, NCR Ranger Combat helmet (29 people) | 126 | ![](critters/humans/nr008m/preview.gif) |
+| `nr009m` | Lost Vegas | NCR, a man: NCR Trooper MP armour, NCR Trooper MP helmet (26 people) | 126 | ![](critters/humans/nr009m/preview.gif) |
+| `nr010f` | Lost Vegas | NCR, a woman: Trooper Fatigues outfit, NCR Beret hat (25 people) | 126 | ![](critters/humans/nr010f/preview.gif) |
+| `nr011m` | Lost Vegas | NCR, a man: Power Brotherhood Of Steel T 45 D armour, Power T 45d Helmet armour (19 people) | 126 | ![](critters/humans/nr011m/preview.gif) |
+| `nr012m` | Lost Vegas | NCR, a man: Trooper Fatigues outfit, NCR Beret hat (19 people) | 126 | ![](critters/humans/nr012m/preview.gif) |
+| `nr013m` | Lost Vegas | NCR, a man: NCR Trooper armour (15 people) | 126 | ![](critters/humans/nr013m/preview.gif) |
+| `nr014m` | Lost Vegas | NCR, a man: Jumpsuit Hoover Dam NCR outfit (15 people) | 126 | ![](critters/humans/nr014m/preview.gif) |
+| `nr015m` | Lost Vegas | NCR, a man: Jumpsuit Hoover Dam Civilian outfit (12 people) | 126 | ![](critters/humans/nr015m/preview.gif) |
+| `nr016m` | Lost Vegas | NCR, a man: NCR Ranger Civilian 01 outfit, NCR Ranger Civilian glasses, NCR Ranger Hat 01 outfit (12 people) | 126 | ![](critters/humans/nr016m/preview.gif) |
+| `nr017m` | Lost Vegas | NCR, a man: Wasteland 01 outfit (11 people) | 126 | ![](critters/humans/nr017m/preview.gif) |
+| `nr018m` | Lost Vegas | NCR, a man: NCR Trooper Face Wrap armour, NCR Trooper helmet (10 people) | 126 | ![](critters/humans/nr018m/preview.gif) |
+| `nr019m` | Lost Vegas | NCR, a man: Power NCR Salvaged armour, Power NCR Helmet armour (10 people) | 126 | ![](critters/humans/nr019m/preview.gif) |
+| `nr020f` | Lost Vegas | NCR, a woman: Jumpsuit Hoover Dam NCR outfit (9 people) | 126 | ![](critters/humans/nr020f/preview.gif) |
+| `nr021f` | Lost Vegas | NCR, a woman: NCR Ranger Civilian 01 outfit, NCR Ranger Civilian glasses, NCR Ranger Hat 01 outfit (9 people) | 126 | ![](critters/humans/nr021f/preview.gif) |
+| `nr022f` | Lost Vegas | NCR, a woman: Wasteland 01 outfit, Metal Helmet armour (9 people) | 126 | ![](critters/humans/nr022f/preview.gif) |
+| `nr023m` | Lost Vegas | NCR, a man: NCR Dead Trooper 01 armour, NCR Trooper helmet (9 people) | 126 | ![](critters/humans/nr023m/preview.gif) |
+| `nr024m` | Lost Vegas | NCR, a man: Trooper Fatigues outfit (9 people) | 126 | ![](critters/humans/nr024m/preview.gif) |
+| `nr025m` | Lost Vegas | NCR, a man: Wasteland 01 outfit, Metal Helmet armour (9 people) | 126 | ![](critters/humans/nr025m/preview.gif) |
+| `nr026m` | Lost Vegas | NCR, a man: Republican 04 outfit (8 people) | 126 | ![](critters/humans/nr026m/preview.gif) |
+| `nr027f` | Lost Vegas | NCR, a woman: Dam War Ranger, NCR Ranger hat (7 people) | 126 | ![](critters/humans/nr027f/preview.gif) |
+| `nr028f` | Lost Vegas | NCR, a woman: Jumpsuit Hoover Dam Civilian outfit (7 people) | 126 | ![](critters/humans/nr028f/preview.gif) |
+| `nr029f` | Lost Vegas | NCR, a woman: NCR Ranger Patrol armour, NCR Ranger Civilian glasses, NCR Ranger hat (6 people) | 126 | ![](critters/humans/nr029f/preview.gif) |
+| `nr030f` | Lost Vegas | NCR, a woman: Power NCR Salvaged armour, Power NCR Helmet armour (6 people) | 126 | ![](critters/humans/nr030f/preview.gif) |
+| `nr031f` | Lost Vegas | NCR, a woman: Republican 01 outfit, Cowboy Hat 02 (6 people) | 126 | ![](critters/humans/nr031f/preview.gif) |
+| `nr032f` | Lost Vegas | NCR, a woman: Wasteland 01 outfit (6 people) | 126 | ![](critters/humans/nr032f/preview.gif) |
+| `nr033m` | Lost Vegas | NCR, a man: Republican 01 outfit, Cowboy Hat 02 (6 people) | 126 | ![](critters/humans/nr033m/preview.gif) |
+| `nr034f` | Lost Vegas | NCR, a woman: NCR Ranger Combat armour, NCR Ranger Combat helmet (5 people) | 126 | ![](critters/humans/nr034f/preview.gif) |
+| `nr035f` | Lost Vegas | NCR, a woman: NCR Ranger Patrol armour, NCR Ranger hat (5 people) | 126 | ![](critters/humans/nr035f/preview.gif) |
+| `nr036m` | Lost Vegas | NCR, a man: Leather armour (5 people) | 126 | ![](critters/humans/nr036m/preview.gif) |
+| `nr037m` | Lost Vegas | NCR, a man: NCR Dead Trooper 01 armour (5 people) | 126 | ![](critters/humans/nr037m/preview.gif) |
+| `nr038m` | Lost Vegas | NCR, a man: NCR Ranger Patrol armour, NCR Ranger Civilian glasses, NCR Ranger hat (5 people) | 126 | ![](critters/humans/nr038m/preview.gif) |
+| `nr039m` | Lost Vegas | NCR, a man: NCR Trooper armour, NCR Beret hat (5 people) | 126 | ![](critters/humans/nr039m/preview.gif) |
+| `nr040f` | Lost Vegas | NCR, a woman: NCR Trooper armour (4 people) | 126 | ![](critters/humans/nr040f/preview.gif) |
+| `nr041f` | Lost Vegas | NCR, a woman: NCR Trooper Face Wrap armour, NCR Trooper helmet (4 people) | 126 | ![](critters/humans/nr041f/preview.gif) |
+| `nr042f` | Lost Vegas | NCR, a woman: Republican 01 outfit (4 people) | 126 | ![](critters/humans/nr042f/preview.gif) |
+| `nr043f` | Lost Vegas | NCR, a woman: Republican 01 outfit, Cowboy Hat 01 (4 people) | 126 | ![](critters/humans/nr043f/preview.gif) |
+| `nr044f` | Lost Vegas | NCR, a woman: Republican 01 outfit, Cowboy Hat 03 (4 people) | 126 | ![](critters/humans/nr044f/preview.gif) |
+| `nr045m` | Lost Vegas | NCR, a man: Dam War Trooper, NCR Trooper helmet (4 people) | 126 | ![](critters/humans/nr045m/preview.gif) |
+| `nr046m` | Lost Vegas | NCR, a man: Merc 06 outfit (4 people) | 126 | ![](critters/humans/nr046m/preview.gif) |
+| `nr047m` | Lost Vegas | NCR, a man: NCR Ranger Civilian 01 outfit (4 people) | 126 | ![](critters/humans/nr047m/preview.gif) |
+| `nr048m` | Lost Vegas | NCR, a man: Republican 01 outfit (4 people) | 126 | ![](critters/humans/nr048m/preview.gif) |
+| `nr049m` | Lost Vegas | NCR, a man: Republican 01 outfit, Cowboy Hat 03 (4 people) | 126 | ![](critters/humans/nr049m/preview.gif) |
+| `nr050f` | Lost Vegas | NCR, a woman: Leather armour (3 people) | 126 | ![](critters/humans/nr050f/preview.gif) |
+| `nr051f` | Lost Vegas | NCR, a woman: Metal armour, Metal Helmet armour (3 people) | 126 | ![](critters/humans/nr051f/preview.gif) |
+| `nr052f` | Lost Vegas | NCR, a woman: Wasteland 03 outfit (3 people) | 126 | ![](critters/humans/nr052f/preview.gif) |
+| `nr053m` | Lost Vegas | NCR, a man: Metal armour, Metal Helmet armour (3 people) | 126 | ![](critters/humans/nr053m/preview.gif) |
+| `nr054m` | Lost Vegas | NCR, a man: Merc 05 outfit (3 people) | 126 | ![](critters/humans/nr054m/preview.gif) |
+| `nr055m` | Lost Vegas | NCR, a man: Republican 02 outfit (3 people) | 126 | ![](critters/humans/nr055m/preview.gif) |
+| `nr056m` | Lost Vegas | NCR, a man: Trooper Fatigues outfit, NCR Trooper helmet (3 people) | 126 | ![](critters/humans/nr056m/preview.gif) |
+| `nr057m` | Lost Vegas | NCR, a man: Wasteland Merchant 01 outfit, Wasteland Merchant Hat outfit (3 people) | 126 | ![](critters/humans/nr057m/preview.gif) |
+| `nr058f` | Lost Vegas | NCR, a woman: nothing worn, NCR Trooper helmet (2 people) | 126 | ![](critters/humans/nr058f/preview.gif) |
+| `nr059f` | Lost Vegas | NCR, a woman: NCR Trooper armour, NCR Beret hat (2 people) | 126 | ![](critters/humans/nr059f/preview.gif) |
+| `nr060f` | Lost Vegas | NCR, a woman: Dam War Trooper, NCR Trooper helmet (2 people) | 126 | ![](critters/humans/nr060f/preview.gif) |
+| `nr061f` | Lost Vegas | NCR, a woman: NCR Ranger Civilian 01 outfit (2 people) | 126 | ![](critters/humans/nr061f/preview.gif) |
+| `nr062f` | Lost Vegas | NCR, a woman: Prewar Negligee outfit (2 people) | 126 | ![](critters/humans/nr062f/preview.gif) |
+| `nr063f` | Lost Vegas | NCR, a woman: Trooper Fatigues outfit, NCR Trooper helmet (2 people) | 126 | ![](critters/humans/nr063f/preview.gif) |
+| `nr064m` | Lost Vegas | NCR, a man: Leather armour, Combat Helmet armour (2 people) | 126 | ![](critters/humans/nr064m/preview.gif) |
+| `nr065m` | Lost Vegas | NCR, a man: Metal armour (2 people) | 126 | ![](critters/humans/nr065m/preview.gif) |
+| `nr066m` | Lost Vegas | NCR, a man: NCR Trooper Bandoleer armour (2 people) | 126 | ![](critters/humans/nr066m/preview.gif) |
+| `nr067m` | Lost Vegas | NCR, a man: NCR Trooper Face Wrap armour (2 people) | 126 | ![](critters/humans/nr067m/preview.gif) |
+| `nr068m` | Lost Vegas | NCR, a man: NCR Trooper Mantle armour, NCR Beret hat (2 people) | 126 | ![](critters/humans/nr068m/preview.gif) |
+| `nr069m` | Lost Vegas | NCR, a man: Dam War Combat Ranger, Dam War Combat Ranger Helm (2 people) | 126 | ![](critters/humans/nr069m/preview.gif) |
+| `nr070m` | Lost Vegas | NCR, a man: Merc 03 outfit (2 people) | 126 | ![](critters/humans/nr070m/preview.gif) |
+| `nr071m` | Lost Vegas | NCR, a man: NCR Ranger Civilian 01 outfit, NCR Ranger Civilian glasses (2 people) | 126 | ![](critters/humans/nr071m/preview.gif) |
+| `nr072m` | Lost Vegas | NCR, a man: Republican 01 outfit, Cowboy Hat 01 (2 people) | 126 | ![](critters/humans/nr072m/preview.gif) |
+| `nr073m` | Lost Vegas | NCR, a man: Wasteland 02 outfit (2 people) | 126 | ![](critters/humans/nr073m/preview.gif) |
+| `nr074m` | Lost Vegas | NCR, a man: Wasteland Doctor 02 outfit (2 people) | 126 | ![](critters/humans/nr074m/preview.gif) |
+| `nr075f` | Lost Vegas | NCR, a woman: nothing worn (Crimson Caravan Guard) | 126 | ![](critters/humans/nr075f/preview.gif) |
+| `nr076f` | Lost Vegas | NCR, a woman: NCR Ranger Patrol armour (Ranger Gomez) | 126 | ![](critters/humans/nr076f/preview.gif) |
+| `nr077f` | Lost Vegas | NCR, a woman: NCR Trooper armour, Combat Helmet armour (Pvt. Christina Morales) | 126 | ![](critters/humans/nr077f/preview.gif) |
+| `nr078f` | Lost Vegas | NCR, a woman: NCR Trooper Bandoleer armour (Mags) | 126 | ![](critters/humans/nr078f/preview.gif) |
+| `nr079f` | Lost Vegas | NCR, a woman: NCR Trooper Bandoleer armour, Shades glasses, NCR 1st Recon Beret hat (Corporal Betsy) | 126 | ![](critters/humans/nr079f/preview.gif) |
+| `nr080f` | Lost Vegas | NCR, a woman: NCR Trooper Bandoleer armour, NCR Beret hat (Lt. Haggerty) | 126 | ![](critters/humans/nr080f/preview.gif) |
+| `nr081f` | Lost Vegas | NCR, a woman: Cass outfit, Cass Hat (Cass) | 126 | ![](critters/humans/nr081f/preview.gif) |
+| `nr082f` | Lost Vegas | NCR, a woman: Gambler 01 outfit, Gambler F Hat 01 (Disguised Hooker) | 126 | ![](critters/humans/nr082f/preview.gif) |
+| `nr083f` | Lost Vegas | NCR, a woman: Gambler 03 outfit (Liza O'Malley) | 126 | ![](critters/humans/nr083f/preview.gif) |
+| `nr084f` | Lost Vegas | NCR, a woman: Jumpsuit Hoover Dam NCR outfit, Reading glasses (Allison Valentine) | 126 | ![](critters/humans/nr084f/preview.gif) |
+| `nr085f` | Lost Vegas | NCR, a woman: Jumpsuit TL Handyman outfit (Kate) | 126 | ![](critters/humans/nr085f/preview.gif) |
 
 ## critters/riders
 
@@ -62,3 +147,37 @@ Credits and permissions for the parts they are made from are in each project's `
 | `mpgrfm` | FOC | Puuku rider: grey horse, a woman | 35 | ![](critters/riders/mpgrfm/preview.gif) |
 | `mpwhml` | FOC | Puuku rider: white horse, a man | 35 | ![](critters/riders/mpwhml/preview.gif) |
 | `mpwhfm` | FOC | Puuku rider: white horse, a woman | 35 | ![](critters/riders/mpwhfm/preview.gif) |
+
+## critters/super_mutants
+
+| Sprite | Project | What | Files | Preview |
+|---|---|---|---|---|
+| `nvsmmn` | Lost Vegas | Super mutant: the Marked Scout Armor | 64 | ![](critters/super_mutants/nvsmmn/preview.gif) |
+| `nvsmch` | Lost Vegas | Super mutant: the Legion centurion's armour and helmet | 64 | ![](critters/super_mutants/nvsmch/preview.gif) |
+| `nvsmlc` | Lost Vegas | Super mutant: the Legion centurion's armour, bare-headed | 64 | ![](critters/super_mutants/nvsmlc/preview.gif) |
+| `nvsmph` | Lost Vegas | Super mutant: the Legion prime's armour and helmet | 64 | ![](critters/super_mutants/nvsmph/preview.gif) |
+| `nvsmle` | Lost Vegas | Super mutant: Leather Armor | 64 | ![](critters/super_mutants/nvsmle/preview.gif) |
+| `nvsmno` | Lost Vegas | Super mutant: no armour, his own trousers and boots | 64 | ![](critters/super_mutants/nvsmno/preview.gif) |
+| `nvsmmg` | Lost Vegas | Super mutant: the Merc Grunt Outfit | 64 | ![](critters/super_mutants/nvsmmg/preview.gif) |
+| `nvsmnl` | Lost Vegas | Super mutant: New Vegas's light super mutant armour | 64 | ![](critters/super_mutants/nvsmnl/preview.gif) |
+| `nvsmnm` | Lost Vegas | Super mutant: New Vegas's medium super mutant armour | 64 | ![](critters/super_mutants/nvsmnm/preview.gif) |
+| `nvsmnb` | Lost Vegas | Super mutant: the Brute's heavy armour and helmet | 64 | ![](critters/super_mutants/nvsmnb/preview.gif) |
+| `nvsmnc` | Lost Vegas | Super mutant: the Master's armour | 64 | ![](critters/super_mutants/nvsmnc/preview.gif) |
+| `nvsmnk` | Lost Vegas | Super mutant: Nightkin | 64 | ![](critters/super_mutants/nvsmnk/preview.gif) |
+| `nvsmkm` | Lost Vegas | Super mutant: Nightkin Master | 64 | ![](critters/super_mutants/nvsmkm/preview.gif) |
+| `nvsmbm` | Lost Vegas | Super mutant: the Marked Scout Armor, bald | 64 | ![](critters/super_mutants/nvsmbm/preview.gif) |
+| `nvsmbl` | Lost Vegas | Super mutant: the Legion centurion's armour, bald | 64 | ![](critters/super_mutants/nvsmbl/preview.gif) |
+| `nvsmbe` | Lost Vegas | Super mutant: Leather Armor, bald | 64 | ![](critters/super_mutants/nvsmbe/preview.gif) |
+| `nvsmbn` | Lost Vegas | Super mutant: no armour, bald | 64 | ![](critters/super_mutants/nvsmbn/preview.gif) |
+| `nvsmbg` | Lost Vegas | Super mutant: the Merc Grunt Outfit, bald | 64 | ![](critters/super_mutants/nvsmbg/preview.gif) |
+| `nvsmbi` | Lost Vegas | Super mutant: light armour, bald | 64 | ![](critters/super_mutants/nvsmbi/preview.gif) |
+| `nvsmbd` | Lost Vegas | Super mutant: medium armour, bald | 64 | ![](critters/super_mutants/nvsmbd/preview.gif) |
+| `nvsmbc` | Lost Vegas | Super mutant: the Master's armour, bald | 64 | ![](critters/super_mutants/nvsmbc/preview.gif) |
+| `nvsmbk` | Lost Vegas | Super mutant: Nightkin, bald | 64 | ![](critters/super_mutants/nvsmbk/preview.gif) |
+| `nvsmbt` | Lost Vegas | Super mutant: Nightkin Master, bald | 64 | ![](critters/super_mutants/nvsmbt/preview.gif) |
+
+## heads
+
+| Sprite | Project | What | Files | Preview |
+|---|---|---|---|---|
+| `rwcal` | FOC | Callum's talking head, from the owner's photographs | 13 | ![](heads/rwcal/preview.png) |

@@ -134,6 +134,47 @@ Credits and permissions for the parts they are made from are in each project's `
 | `nr083f` | Lost Vegas | NCR, a woman: Gambler 03 outfit (Liza O'Malley) | 126 | ![](critters/humans/nr083f/preview.gif) |
 | `nr084f` | Lost Vegas | NCR, a woman: Jumpsuit Hoover Dam NCR outfit, Reading glasses (Allison Valentine) | 126 | ![](critters/humans/nr084f/preview.gif) |
 | `nr085f` | Lost Vegas | NCR, a woman: Jumpsuit TL Handyman outfit (Kate) | 126 | ![](critters/humans/nr085f/preview.gif) |
+| `nr086f` | Lost Vegas | NCR, a woman: Merc 01 outfit, Head Wrap 04 (Assistant) | 126 | ![](critters/humans/nr086f/preview.gif) |
+| `nr087f` | Lost Vegas | NCR, a woman: Merc 02 outfit (Elizabeth Kieran) | 126 | ![](critters/humans/nr087f/preview.gif) |
+| `nr088f` | Lost Vegas | NCR, a woman: Merc 03 outfit, Wasteland Merchant Hat outfit (Lacey) | 126 | ![](critters/humans/nr088f/preview.gif) |
+| `nr089f` | Lost Vegas | NCR, a woman: NCR Ranger Civilian 01 outfit, NCR Ranger Civilian glasses, NCR Ranger hat (NCR Ranger) | 126 | ![](critters/humans/nr089f/preview.gif) |
+| `nr090f` | Lost Vegas | NCR, a woman: NCR Ranger Civilian 02 outfit, NCR Ranger Civilian glasses, NCR Ranger Hat 02 outfit (Ranger Ghost) | 126 | ![](critters/humans/nr090f/preview.gif) |
+| `nr091f` | Lost Vegas | NCR, a woman: Slave 1 outfit (Ranger Stella) | 126 | ![](critters/humans/nr091f/preview.gif) |
+| `nr092f` | Lost Vegas | NCR, a woman: Prewar Casualwear 2 outfit, Gambler F Hat 01 (Disguised Hooker) | 126 | ![](critters/humans/nr092f/preview.gif) |
+| `nr093f` | Lost Vegas | NCR, a woman: Republican 02 outfit, Cowboy Hat 04 (Morgan Blake) | 126 | ![](critters/humans/nr093f/preview.gif) |
+| `nr094f` | Lost Vegas | NCR, a woman: Rivet City Scientist outfit (Angela Williams) | 126 | ![](critters/humans/nr094f/preview.gif) |
+| `nr095f` | Lost Vegas | NCR, a woman: Wasteland 01 outfit, Wasteland Hat 02 outfit (Destitute Traveler) | 126 | ![](critters/humans/nr095f/preview.gif) |
+| `nr096f` | Lost Vegas | NCR, a woman: Wasteland 02 outfit (Janet) | 126 | ![](critters/humans/nr096f/preview.gif) |
+| `nr097f` | Lost Vegas | NCR, a woman: Wasteland Doctor 02 outfit (Keely) | 126 | ![](critters/humans/nr097f/preview.gif) |
+| `nr098f` | Lost Vegas | NCR, a woman: Wasteland Merchant 01 outfit, Wasteland Merchant Hat outfit (Arms Merchant) | 126 | ![](critters/humans/nr098f/preview.gif) |
+| `nr099m` | Lost Vegas | NCR, a man: NCR Trooper armour, Combat Helmet armour (NCR Trooper) | 126 | ![](critters/humans/nr099m/preview.gif) |
+| `nr100m` | Lost Vegas | NCR, a man: NCR Trooper armour, Reading glasses (Poindexter) | 126 | ![](critters/humans/nr100m/preview.gif) |
+| `nr101m` | Lost Vegas | NCR, a man: NCR Trooper armour, NCR Ranger hat (Corporal Sterling) | 126 | ![](critters/humans/nr101m/preview.gif) |
+| `nr102m` | Lost Vegas | NCR, a man: NCR Trooper Bandoleer armour, NCR 1st Recon Beret hat (Sergeant Bitter-Root) | 126 | ![](critters/humans/nr102m/preview.gif) |
+| `nr103m` | Lost Vegas | NCR, a man: NCR Trooper Bandoleer armour, NCR Trooper helmet (First Sergeant Astor) | 126 | ![](critters/humans/nr103m/preview.gif) |
+| `nr104m` | Lost Vegas | NCR, a man: NCR Trooper Face Wrap armour, Blackrimmed glasses, NCR 1st Recon Beret hat (10 of Spades) | 126 | ![](critters/humans/nr104m/preview.gif) |
+| `nr105m` | Lost Vegas | NCR, a man: NCR Trooper Mantle armour (Lieutenant Romanowski) | 126 | ![](critters/humans/nr105m/preview.gif) |
+| `nr106m` | Lost Vegas | NCR, a man: NCR Trooper Mantle armour, NCR 1st Recon Beret hat (Lieutenant Gorobets) | 126 | ![](critters/humans/nr106m/preview.gif) |
+| `nr107m` | Lost Vegas | NCR, a man: NCR Trooper Mantle armour, NCR Trooper helmet (Sgt. McCredie) | 126 | ![](critters/humans/nr107m/preview.gif) |
+| `nr108m` | Lost Vegas | NCR, a man: Dam War Trooper (VHDOliverTrooper) | 126 | ![](critters/humans/nr108m/preview.gif) |
+| `nr109m` | Lost Vegas | NCR, a man: Ambassador Crocker outfit (Ambassador Dennis Crocker) | 126 | ![](critters/humans/nr109m/preview.gif) |
+| `nr110m` | Lost Vegas | NCR, a man: Gambler 01 outfit, Gambler M Hat 01 (Gambler) | 126 | ![](critters/humans/nr110m/preview.gif) |
+| `nr111m` | Lost Vegas | NCR, a man: Jumpsuit TL Handyman outfit, Blackrimmed glasses (Mike Lawson) | 126 | ![](critters/humans/nr111m/preview.gif) |
+| `nr112m` | Lost Vegas | NCR, a man: Kimball Suit outfit (President Kimball) | 126 | ![](critters/humans/nr112m/preview.gif) |
+| `nr113m` | Lost Vegas | NCR, a man: Merc 05 outfit, Head Wrap 04 (Little Beard) | 126 | ![](critters/humans/nr113m/preview.gif) |
+| `nr114m` | Lost Vegas | NCR, a man: Merc 05 outfit, Wasteland Hat 05 outfit (Cpl. William Farber) | 126 | ![](critters/humans/nr114m/preview.gif) |
+| `nr115m` | Lost Vegas | NCR, a man: NCR Ranger Civilian 01 outfit, NCR Ranger Combat helmet (NCR Ranger) | 126 | ![](critters/humans/nr115m/preview.gif) |
+| `nr116m` | Lost Vegas | NCR, a man: NCR Ranger Civilian 02 outfit (Chief Hanlon) | 126 | ![](critters/humans/nr116m/preview.gif) |
+| `nr117m` | Lost Vegas | NCR, a man: Prewar Businesswear Dirty DARK outfit, Shades glasses (Mister Holdout) | 126 | ![](critters/humans/nr117m/preview.gif) |
+| `nr118m` | Lost Vegas | NCR, a man: Prewar Spring 2 Dirty outfit, Gambler M Hat 01 (Carlitos) | 126 | ![](critters/humans/nr118m/preview.gif) |
+| `nr119m` | Lost Vegas | NCR, a man: Project Purity Doctor outfit (Dr. Kemp) | 126 | ![](critters/humans/nr119m/preview.gif) |
+| `nr120m` | Lost Vegas | NCR, a man: Republican 03 outfit (Trent Bascom) | 126 | ![](critters/humans/nr120m/preview.gif) |
+| `nr121m` | Lost Vegas | NCR, a man: Republican 04 outfit, Construction hat (Chomps Lewis) | 126 | ![](critters/humans/nr121m/preview.gif) |
+| `nr122m` | Lost Vegas | NCR, a man: Rivet City Scientist outfit (Thomas Hildern) | 126 | ![](critters/humans/nr122m/preview.gif) |
+| `nr123m` | Lost Vegas | NCR, a man: Wasteland 01 outfit, Wasteland Hat 04 outfit (Destitute Traveler) | 126 | ![](critters/humans/nr123m/preview.gif) |
+| `nr124m` | Lost Vegas | NCR, a man: Wasteland 03 outfit (Junkie) | 126 | ![](critters/humans/nr124m/preview.gif) |
+| `nr125m` | Lost Vegas | NCR, a man: Wasteland Doctor 01 outfit (Doc Sawbones) | 126 | ![](critters/humans/nr125m/preview.gif) |
+| `nr126m` | Lost Vegas | NCR, a man: Wasteland Doctor 01 outfit, Wasteland Hat 05 outfit (Bert Gunnarsson) | 126 | ![](critters/humans/nr126m/preview.gif) |
 
 ## critters/riders
 

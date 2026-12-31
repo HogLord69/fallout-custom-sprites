@@ -4,7 +4,7 @@ What FOC and Fallout: Lost Vegas have of their own for Fallout 2, ready to put i
 
 | Folder | What is in it |
 |---|---|
-| [People](critters/humans/README.md) | 160 |
+| [People](critters/humans/README.md) | 158 |
 | [Super mutants](critters/super_mutants/README.md) | 23 |
 | [Creatures](critters/creatures/README.md) | 13 |
 | [Riders](critters/riders/README.md) | 8 |

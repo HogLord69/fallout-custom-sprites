@@ -60,7 +60,6 @@ Each has all of Fallout 2's animations, six facings each, on the Hog rigging: 12
 | [`nr020f`](nr020f) | Lost Vegas | NCR, a woman: Jumpsuit Hoover Dam NCR outfit (9 people) | 126 | ![](nr020f/preview.gif) |
 | [`nr021f`](nr021f) | Lost Vegas | NCR, a woman: NCR Ranger Civilian 01 outfit, NCR Ranger Civilian glasses, NCR Ranger Hat 01 outfit (9 people) | 126 | ![](nr021f/preview.gif) |
 | [`nr022f`](nr022f) | Lost Vegas | NCR, a woman: Wasteland 01 outfit, Metal Helmet armour (9 people) | 126 | ![](nr022f/preview.gif) |
-| [`nr023m`](nr023m) | Lost Vegas | NCR, a man: NCR Dead Trooper 01 armour, NCR Trooper helmet (9 people) | 126 | ![](nr023m/preview.gif) |
 | [`nr024m`](nr024m) | Lost Vegas | NCR, a man: Trooper Fatigues outfit (9 people) | 126 | ![](nr024m/preview.gif) |
 | [`nr025m`](nr025m) | Lost Vegas | NCR, a man: Wasteland 01 outfit, Metal Helmet armour (9 people) | 126 | ![](nr025m/preview.gif) |
 | [`nr026m`](nr026m) | Lost Vegas | NCR, a man: Republican 04 outfit (8 people) | 126 | ![](nr026m/preview.gif) |
@@ -74,7 +73,6 @@ Each has all of Fallout 2's animations, six facings each, on the Hog rigging: 12
 | [`nr034f`](nr034f) | Lost Vegas | NCR, a woman: NCR Ranger Combat armour, NCR Ranger Combat helmet (5 people) | 126 | ![](nr034f/preview.gif) |
 | [`nr035f`](nr035f) | Lost Vegas | NCR, a woman: NCR Ranger Patrol armour, NCR Ranger hat (5 people) | 126 | ![](nr035f/preview.gif) |
 | [`nr036m`](nr036m) | Lost Vegas | NCR, a man: Leather armour (5 people) | 126 | ![](nr036m/preview.gif) |
-| [`nr037m`](nr037m) | Lost Vegas | NCR, a man: NCR Dead Trooper 01 armour (5 people) | 126 | ![](nr037m/preview.gif) |
 | [`nr038m`](nr038m) | Lost Vegas | NCR, a man: NCR Ranger Patrol armour, NCR Ranger Civilian glasses, NCR Ranger hat (5 people) | 126 | ![](nr038m/preview.gif) |
 | [`nr039m`](nr039m) | Lost Vegas | NCR, a man: NCR Trooper armour, NCR Beret hat (5 people) | 126 | ![](nr039m/preview.gif) |
 | [`nr040f`](nr040f) | Lost Vegas | NCR, a woman: NCR Trooper armour (4 people) | 126 | ![](nr040f/preview.gif) |

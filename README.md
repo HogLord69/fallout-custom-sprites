@@ -11,6 +11,7 @@ What FOC and Fallout: Lost Vegas have of their own for Fallout 2, ready to put i
 | [Talking heads](heads/README.md) | 54 |
 | [Backdrops](backdrops/README.md) | 42 |
 | [Scenery](scenery/README.md) | 12,021 pictures |
+| [Maps](maps/README.md) | 3 |
 
 [M.U.C.K.](https://github.com/HogLord69/MUCK), the map editor these were made with, opens them all, and makes new ones from 3D models and pictures.
 

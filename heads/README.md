@@ -55,7 +55,6 @@ Each has its three moods, the changes between them, its fidgets and its mouths; 
 | [`nvmoo`](nvmoo) | Lost Vegas | Colonel Moore | 19 | ![](nvmoo/preview.png) |
 | [`nvoli`](nvoli) | Lost Vegas | General Oliver | 19 | ![](nvoli/preview.png) |
 | [`nvkim`](nvkim) | Lost Vegas | President Kimball | 19 | ![](nvkim/preview.png) |
-| [`nvlan`](nvlan) | Lost Vegas | Legate Lanius | 19 | ![](nvlan/preview.png) |
 | [`nvhan`](nvhan) | Lost Vegas | Chief Hanlon | 19 | ![](nvhan/preview.png) |
 | [`nvyes`](nvyes) | Lost Vegas | Yes Man | 17 | ![](nvyes/preview.png) |
 | [`nvhou`](nvhou) | Lost Vegas | Mr. House | 17 | ![](nvhou/preview.png) |

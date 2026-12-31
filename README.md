@@ -8,7 +8,7 @@ What FOC and Fallout: Lost Vegas have of their own for Fallout 2, ready to put i
 | [Super mutants](critters/super_mutants/README.md) | 23 |
 | [Creatures](critters/creatures/README.md) | 13 |
 | [Riders](critters/riders/README.md) | 8 |
-| [Talking heads](heads/README.md) | 55 |
+| [Talking heads](heads/README.md) | 54 |
 | [Backdrops](backdrops/README.md) | 42 |
 | [Scenery](scenery/README.md) | 12,021 pictures |
 

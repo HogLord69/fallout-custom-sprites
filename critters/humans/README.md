@@ -23,6 +23,7 @@ Each has all of Fallout 2's animations, six facings each, on the Hog rigging: 12
 | [`hffron`](hffron) | FOC | Frontierswoman (model by GoatBoy) | 126 | ![](hffron/preview.gif) |
 | [`hmshad`](hmshad) | FOC | Shady Sands Man | 126 | ![](hmshad/preview.gif) |
 | [`hfshad`](hfshad) | FOC | Shady Sands Woman | 126 | ![](hfshad/preview.gif) |
+| [`hmwarr`](hmwarr) | FOC | a bow for Fallout 2's tribal man: the eight animations he has with it, and nothing else of his | 8 | ![](hmwarr/preview.gif) |
 | [`nvdocm`](nvdocm) | Lost Vegas | Doc Mitchell | 126 | ![](nvdocm/preview.gif) |
 | [`nvsunn`](nvsunn) | Lost Vegas | Sunny Smiles | 126 | ![](nvsunn/preview.gif) |
 | [`nvtrud`](nvtrud) | Lost Vegas | Trudy | 126 | ![](nvtrud/preview.gif) |
